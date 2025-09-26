@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design with CSS Media Queries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Interactive Control Panel -->
+    <div class="control-panel">
+        <div class="viewport-info">
+            <div class="viewport-width">
+                <span class="label">Viewport:</span>
+                <span id="current-width">1200</span>px
+            </div>
+            <div class="breakpoint-indicator">
+                <span class="label">Active:</span>
+                <span id="active-breakpoint" class="breakpoint-badge desktop">Desktop</span>
+            </div>
+        </div>
+        <div class="device-buttons">
+            <button class="btn btn--sm device-btn active" data-device="desktop" data-width="1200">
+                Desktop (1200px+)
+            </button>
+            <button class="btn btn--sm device-btn" data-device="tablet" data-width="900">
+                Tablet (768px-1023px)
+            </button>
+            <button class="btn btn--sm device-btn" data-device="mobile" data-width="375">
+                Mobile (320px-767px)
+            </button>
+        </div>
+        <button class="btn btn--secondary btn--sm" id="toggle-code">
+            View CSS Code
+        </button>
+    </div>
+
+    <!-- Main Website Content -->
+    <div class="website-container" id="website-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>ResponsiveDemo</h1>
+                </div>
+                <nav class="nav" id="main-nav">
+                    <ul class="nav-list">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#portfolio">Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <button class="mobile-menu-toggle" id="mobile-menu-toggle" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-content">
+                <h2>Building Responsive Websites</h2>
+                <p>Learn how CSS media queries transform desktop layouts into mobile-friendly experiences</p>
+                <button class="btn btn--primary btn--lg">Get Started</button>
+            </div>
+            <div class="hero-image">
+                <div class="placeholder-image">
+                    <span>Hero Image</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Content Area -->
+        <main class="main-content">
+            <div class="content-grid">
+                <!-- Main Articles -->
+                <div class="articles-section">
+                    <h3>Latest Articles</h3>
+                    <div class="articles-grid">
+                        <article class="article-card">
+                            <div class="article-image">
+                                <div class="placeholder-image">
+                                    <span>Article 1</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h4>Understanding Media Queries</h4>
+                                <p>Learn the fundamentals of responsive design and how media queries work to create fluid layouts.</p>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </article>
+                        <article class="article-card">
+                            <div class="article-image">
+                                <div class="placeholder-image">
+                                    <span>Article 2</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h4>Mobile-First Design</h4>
+                                <p>Discover why starting with mobile design and scaling up is the modern approach to web development.</p>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </article>
+                        <article class="article-card">
+                            <div class="article-image">
+                                <div class="placeholder-image">
+                                    <span>Article 3</span>
+                                </div>
+                            </div>
+                            <div class="article-content">
+                                <h4>Flexible Grid Systems</h4>
+                                <p>Explore how CSS Grid and Flexbox create responsive layouts that adapt to any screen size.</p>
+                                <a href="#" class="read-more">Read More</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Sidebar -->
+                <aside class="sidebar">
+                    <div class="widget">
+                        <h4>Quick Tips</h4>
+                        <ul class="tips-list">
+                            <li>Use relative units like rem and em</li>
+                            <li>Test on real devices</li>
+                            <li>Optimize images for mobile</li>
+                            <li>Keep navigation touch-friendly</li>
+                        </ul>
+                    </div>
+                    <div class="widget">
+                        <h4>Breakpoint Guide</h4>
+                        <div class="breakpoint-guide">
+                            <div class="breakpoint-item">
+                                <strong>Mobile:</strong> &lt; 768px
+                            </div>
+                            <div class="breakpoint-item">
+                                <strong>Tablet:</strong> 768px - 1023px
+                            </div>
+                            <div class="breakpoint-item">
+                                <strong>Desktop:</strong> 1024px+
+                            </div>
+                        </div>
+                    </div>
+                </aside>
+            </div>
+        </main>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h4>Company</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Team</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">News</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="#">Web Design</a></li>
+                        <li><a href="#">Development</a></li>
+                        <li><a href="#">Consulting</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Resources</h4>
+                    <ul>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">Tutorials</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Community</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li>Email: hello@example.com</li>
+                        <li>Phone: (555) 123-4567</li>
+                        <li>Address: 123 Web St</li>
+                        <li>City, State 12345</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 ResponsiveDemo. All rights reserved.</p>
+            </div>
+        </footer>
+    </div>
+
+    <!-- Code Viewer Modal -->
+    <div class="modal hidden" id="code-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Active CSS Media Queries</h3>
+                <button class="modal-close" id="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="code-section" id="active-code">
+                    <h4>Current Breakpoint: <span id="modal-breakpoint">Desktop</span></h4>
+                    <pre><code id="css-code"></code></pre>
+                </div>
+                <div class="tips-section">
+                    <h4>Responsive Design Tips</h4>
+                    <ul id="tips-list">
+                        <li>Start with mobile-first design approach</li>
+                        <li>Use relative units (rem, em, %) instead of fixed pixels</li>
+                        <li>Test your design on multiple devices and screen sizes</li>
+                        <li>Optimize images for different screen resolutions</li>
+                        <li>Keep navigation simple and touch-friendly on mobile</li>
+                        <li>Ensure text remains readable at all screen sizes</li>
+                        <li>Use CSS Grid and Flexbox for flexible layouts</li>
+                        <li>Consider loading performance on mobile devices</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
